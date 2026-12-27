@@ -10,6 +10,7 @@ The personal website of Joanna Lopez. It is plain HTML, CSS and JavaScript, put 
 | The menu, footer or anything on every page | `_layouts/default.html` |
 | Colors and fonts | The `:root` block at the top of `assets/css/site.css` |
 | Your email or the site's address | `_config.yml` |
+| The visitor counter (remove the line to turn it off) | `goatcounter` in `_config.yml` |
 | A demo or the slide viewer | `assets/js/` |
 
 The lines between `---` at the top of each page set its browser tab title and its description in search results.

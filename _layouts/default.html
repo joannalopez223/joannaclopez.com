@@ -59,5 +59,8 @@
 {%- for script in page.scripts %}
 <script src="assets/js/{{ script }}.js" defer></script>
 {%- endfor %}
+{%- if site.goatcounter %}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" src="https://gc.zgo.at/count.js" async></script>
+{%- endif %}
 </body>
 </html>
