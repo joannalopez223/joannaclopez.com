@@ -1,0 +1,232 @@
+---
+layout: default
+title: "Road Citizen Inspector"
+description: "Road Citizen Inspector helps people explore the traffic data their community collects. See the study, slides and poster, and try reading the charts."
+scripts: [slides, quiz]
+---
+<div class="page-top">
+<div class="wrap page-head">
+<h1 class="paper-title">Road Citizen Inspector (RCI): A Web-Based Visualization Application and User-Centered Usability Evaluation for Citizen Science Traffic Monitoring</h1>
+<p class="tagline">How can people explore the traffic data their community collects?</p>
+<h2 class="eyebrow" style="margin-top:32px">Authors</h2>
+<ul class="chips">
+<li class="author"><span aria-hidden="true" class="initials">AZ</span>Zaremehrjardi, A.</li>
+<li class="author author-me"><span aria-hidden="true" class="initials initials-me">JL</span>Lopez, J.</li>
+<li class="author"><span aria-hidden="true" class="initials">SD</span>Dascalu, S. M.</li>
+<li class="author"><span aria-hidden="true" class="initials">FH</span>Harris, F. C., Jr.</li></ul></div></div>
+<div class="wrap page-body">
+<section class="venue">
+<p class="venue-kind">2026</p>
+<p class="venue-name">34th IEEE/ACIS Int. Conf. on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD 2026)</p>
+<p class="venue-note">Conference paper, Okayama University, Japan, August 22 to 24, 2026. Special Session 3-3, Theory and Application of Innovative Software. Presented by Joanna Lopez</p></section>
+<section style="margin-top:44px;display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:30px">
+<figure style="margin:0;width:100%">
+<img src="assets/img/rci-app.webp" alt="The Road Citizen Inspector project workspace. A flowing chart shows cars, motorcycles and trucks by hour, with a peak around 8 AM" width="1800" height="1020" style="display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 14px 34px rgba(51,50,48,.16)">
+<figcaption style="margin-top:16px;font-size:14px;line-height:1.5;color:var(--mute)">The project workspace. The flowing chart shows how the mix of vehicles changes through the day.</figcaption></figure>
+<details open style="border:1px solid var(--line);border-radius:16px;padding:0 20px;background:var(--soft)">
+<summary class="fold-title">In plain language <span aria-hidden="true" class="fold-plus">+</span></summary>
+<p style="margin:0 0 20px">Rural towns often have no way to count traffic, because the usual sensors cost too much. We built a web app that lets people collect traffic data with low-power sensors and explore it as charts. In a small study, five students got nearly every task right, but most found the app cluttered or hard to set up. That told us what to fix first: show less at once, and guide people through setup.</p></details>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<p style="margin:0;display:flex;flex-wrap:wrap;gap:10px"><a href="https://github.com/araamz/road-citizen-inspector-public" target="_blank" rel="noopener" class="btn">Code on GitHub</a></p></div>
+<div>
+<h2 class="eyebrow">Cite this paper</h2>
+<p style="margin:0;font-size:16px">Zaremehrjardi, A., Lopez, J., Dascalu, S. M., &amp; Harris, F. C., Jr. (2026, August 22–24). Road Citizen Inspector (RCI): A web-based visualization application and user-centered usability evaluation for citizen science traffic monitoring. <em>34th IEEE/ACIS International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD 2026)</em>, Okayama, Japan.</p></div></div>
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:30px">
+<div>
+<h2 class="eyebrow">Abstract</h2>
+<p style="margin:0;font-size:18px;line-height:1.6">Traffic monitoring is traditionally a governmental function delivered through Intelligent Transportation Systems (ITS), yet the cost of installing and maintaining such infrastructure places continuous monitoring out of reach for many rural and low-density communities, a coverage gap often described as the “missing mile.” Citizen science offers a scalable alternative, but its success depends on whether non-expert participants can actually use the digital tools that mediate data collection and interpretation. This paper presents the Road Citizen Inspector (RCI), a web-based visualization application that enables citizen scientists to inspect and interpret traffic data gathered by low-power, LoRaWAN-enabled sensors. RCI is implemented as a React application organized into distinct data-access, application-state, local-persistence, and presentation layers, and it renders traffic readings through a set of purpose-built visualizations. We evaluate RCI with a user-centered, mixed-methods usability study that triangulates a data-visualization-literacy pre-test (Mini-VLAT), a Nielsen heuristic rating scale, and the System Usability Scale (SUS). Participants completed core interpretation tasks with high accuracy, yet rated perceived usability in the “poor” band (M = 44.3) driven primarily by visual clutter and onboarding complexity rather than by difficulty reading the underlying charts. We translate these findings into a prioritized, evidence-ranked set of design implications for citizen-science web applications. This work aims to support greater public engagement in traffic monitoring, which can help transportation agencies expand network coverage and leverage citizen-collected data to improve the driving experience for all travelers.</p></div>
+<div>
+<h2 class="eyebrow">Who it can help</h2>
+<ul style="margin:0;padding:0;list-style:none;display:grid;gap:14px">
+<li><strong style="font-weight:600">Rural communities</strong><br>See which vehicles pass through, and when traffic peaks.</li>
+<li><strong style="font-weight:600">Neighborhoods</strong><br>Find the streets where cars drive too fast.</li>
+<li><strong style="font-weight:600">Transportation agencies</strong><br>Fill coverage gaps with data that residents collect and share.</li></ul></div></div></section>
+<section style="margin-top:48px">
+<h2 class="eyebrow">Study results</h2>
+<div style="display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start">
+<div style="flex:1 1 400px;min-width:0;display:grid;gap:32px">
+<table class="table"><caption class="table-title">Scores</caption>
+<tr><th scope="col" class="cell-label-head">Measure</th><th scope="col" class="cell-num-head">Average</th><th scope="col" class="cell-num-head">SD</th></tr>
+<tr><th scope="row" class="cell-label">Chart reading (Mini-VLAT items, out of 8)</th><td class="cell-num">6.2</td><td class="cell-num">1.30</td></tr>
+<tr><th scope="row" class="cell-label">Usability (SUS, out of 100)</th><td class="cell-num">44.3</td><td class="cell-num">28.2</td></tr></table>
+<table class="table"><caption class="table-title">Tasks</caption>
+<tr><th scope="col" class="cell-label-head">Task</th><th scope="col" class="cell-num-head">Correct</th></tr>
+<tr><th scope="row" class="cell-label">Reached the landing page</th><td class="cell-num">5 of 5</td></tr>
+<tr><th scope="row" class="cell-label">Named the top vehicle type</th><td class="cell-num">5 of 5</td></tr>
+<tr><th scope="row" class="cell-label">Read the northbound count</th><td class="cell-num">5 of 5</td></tr>
+<tr><th scope="row" class="cell-label">Read the minimum and maximum speeds</th><td class="cell-num">4 of 5</td></tr>
+<tr><th scope="row" class="cell-label">Found the busiest hour</th><td class="cell-num">5 of 5</td></tr>
+<tr><th scope="row" class="cell-label">Read the number of lanes</th><td class="cell-num">5 of 5</td></tr></table></div>
+<div class="col-400">
+<table class="table"><caption class="table-title">Design ratings, from 1 to 7</caption>
+<tr><th scope="col" class="cell-label-head">Heuristic</th><th scope="col" class="cell-num-head">Average</th><th scope="col" class="cell-num-head">SD</th></tr>
+<tr><th scope="row" class="cell-label">Match with the real world</th><td class="cell-num">5.4</td><td class="cell-num">0.55</td></tr>
+<tr><th scope="row" class="cell-label">Consistency and standards</th><td class="cell-num">5.2</td><td class="cell-num">1.64</td></tr>
+<tr><th scope="row" class="cell-label">Flexibility and efficiency</th><td class="cell-num">5.0</td><td class="cell-num">1.41</td></tr>
+<tr><th scope="row" class="cell-label">User control and freedom</th><td class="cell-num">4.6</td><td class="cell-num">2.30</td></tr>
+<tr><th scope="row" class="cell-label">Recognition over recall</th><td class="cell-num">4.0</td><td class="cell-num">2.55</td></tr>
+<tr><th scope="row" class="cell-label">Visibility of system status</th><td class="cell-num">3.4</td><td class="cell-num">1.95</td></tr>
+<tr><th scope="row" class="cell-label">Error prevention</th><td class="cell-num">3.4</td><td class="cell-num">2.30</td></tr>
+<tr><th scope="row" class="cell-label">Help and documentation</th><td class="cell-num">3.4</td><td class="cell-num">1.95</td></tr>
+<tr><th scope="row" class="cell-label">Minimalist design</th><td class="cell-num">3.2</td><td class="cell-num">1.64</td></tr>
+<tr><th scope="row" class="cell-label">Recovering from errors</th><td class="cell-num">3.2</td><td class="cell-num">1.30</td></tr></table></div></div>
+<p style="margin:18px 0 0;font-size:14px;color:var(--mute)">Results from five participants. SD is the standard deviation, or how much their scores varied.</p></section>
+<section style="margin-top:48px">
+<h2 class="eyebrow">Slides from my SNPD talk</h2>
+<div class="slide-frame">
+<img src="assets/img/slides-rci/01.webp" alt="Slide 1: Road Citizen Inspector (RCI): A Web-Based Visualization Application &amp; User-Centered Usability Evaluation for Citizen Science Traffic Monitoring" loading="lazy" width="1601" height="900" data-slide>
+<img src="assets/img/slides-rci/02.webp" alt="Slide 2: OVERVIEW" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/03.webp" alt="Slide 3: INTRODUCTION" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/04.webp" alt="Slide 4: INTRODUCTION: Intelligent Transportation Systems" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/05.webp" alt="Slide 5: BACKGROUND: Intelligent Transportation Systems" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/06.webp" alt="Slide 6: Intelligent Transportation Systems" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/07.webp" alt="Slide 7: INTRODUCTION: Missing Mile" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/08.webp" alt="Slide 8: INTRODUCTION: Citizen Science" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/09.webp" alt="Slide 9: RELATED WORKS" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/10.webp" alt="Slide 10: RELATED WORKS: Crowdsourcing Transportation Networks" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/11.webp" alt="Slide 11: RELATED WORKS: Crowdsourcing Transportation Networks" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/12.webp" alt="Slide 12: RELATED WORKS: Visualization Techniques" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/13.webp" alt="Slide 13: RELATED WORKS: TripVista - Triple Perspective Visual Trajectory Analytics" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/14.webp" alt="Slide 14: CHALLENGES &amp; MOTIVATIONS" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/15.webp" alt="Slide 15: CHALLENGES &amp; MOTIVATIONS: Motivation" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/16.webp" alt="Slide 16: CHALLENGES &amp; MOTIVATIONS: Challenges" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/17.webp" alt="Slide 17: METHODOLOGY" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/18.webp" alt="Slide 18: METHODOLOGY: Overview" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/19.webp" alt="Slide 19: METHODOLOGY: Requirements Analysis" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/20.webp" alt="Slide 20: METHODOLOGY: Proposed Traffic Counting Device (TCD)" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/21.webp" alt="Slide 21: METHODOLOGY: Web Application" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/22.webp" alt="Slide 22: SCENARIOS OF USE &amp; DEMO" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/23.webp" alt="Slide 23: SCENARIOS OF USE – A, B &amp; C" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/24.webp" alt="Slide 24: SCENARIOS OF USE – Demonstration" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/25.webp" alt="Slide 25: USER STUDY &amp; PEER REVIEW FEEDBACK" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/26.webp" alt="Slide 26: USER STUDY &amp; PEER REVIEW FEEDBACK: Mixed-Methods Evaluation Design" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/27.webp" alt="Slide 27: PEER REVIEW FEEDBACK: Mixed-Methods Evaluation Design" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/28.webp" alt="Slide 28: PEER REVIEW FEEDBACK: Results (n = 5)" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/29.webp" alt="Slide 29: PEER REVIEW FEEDBACK: Results (n = 5)" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/30.webp" alt="Slide 30: CONCLUSION AND FUTURE WORK" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/31.webp" alt="Slide 31: CONCLUSION AND FUTURE WORK: Conclusion" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/32.webp" alt="Slide 32: CONCLUSION AND FUTURE WORK: Future Work" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/33.webp" alt="Slide 33: REFERENCES" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/34.webp" alt="Slide 34: Selected references" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/35.webp" alt="Slide 35: Acknowledgments" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/36.webp" alt="Slide 36: Acknowledgements" loading="lazy" width="1601" height="900" data-slide hidden>
+<img src="assets/img/slides-rci/37.webp" alt="Slide 37: Acknowledgements: Nara, JPN" loading="lazy" width="1601" height="900" data-slide hidden></div>
+<div class="slide-controls">
+<button type="button" data-slide-prev class="btn">Previous</button>
+<p aria-live="polite" class="slide-count">Slide <span data-slide-number>1</span> of 37</p>
+<button type="button" data-slide-next class="btn btn-solid">Next slide</button></div>
+<details class="fold">
+<summary class="fold-title">Slide text (accessible version) <span aria-hidden="true" class="fold-plus">+</span></summary>
+<h3 class="text-heading">1. Road Citizen Inspector (RCI): A Web-Based Visualization Application &amp; User-Centered Usability Evaluation for Citizen Science Traffic Monitoring</h3>
+<p class="text-body">Araam Zaremehrjardi, Joanna Lopez*, Dr. Sergiu Dascalu, &amp; Dr. Frederick C. Harris Jr. Department of Computer Science and Engineering University of Nevada, Reno.</p>
+<h3 class="text-heading">2. OVERVIEW</h3>
+<p class="text-body">Introduction Background &amp; Related Work RCI Web Application Architecture User Centered Design &amp; Foundations. Evaluation &amp; Results Design Implications Conclusion &amp; Future Work.</p>
+<h3 class="text-heading">3. INTRODUCTION</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">4. INTRODUCTION: Intelligent Transportation Systems</h3>
+<p class="text-body">Intelligent Transportation Systems is the composition of one or more of the following technologies: Advanced Traffic Management Systems (ATMS) Advanced Traveler Information Systems (ATIS) Advanced Public Transportation Systems (APTS). “An operational system of various technologies that, when combined and managed, improve operating capabilities of the overall [transportation] system [7].” U.S. Department of Transportation.</p>
+<h3 class="text-heading">5. BACKGROUND: Intelligent Transportation Systems</h3>
+<p class="text-body">Figure 1.1: Typical Inductive Loop Detector configuration showing paired loops embedded in pavement connected to a roadside control cabinet. The cabinet relays the data stream to a network backbone to be used by other services.</p>
+<h3 class="text-heading">6. Intelligent Transportation Systems</h3>
+<p class="text-body">Table 1.1: Comparison of monitoring sensors and their characteristics based on installation type, robustness during inclement weather, and ideal application scenarios. Figure 1.3: Waymo uses LiDAR (Light Detection and Ranging) as a core pillar of its sensor suite to generate a real-time. Monitoring Sensor; Installation Location; Installation Invasive; Weather Robustness; Ideal Use Case. Camera; Over-/Side- roadway; Non-Invasive; Low-Medium; Urban intersections, daylight monitoring. LiDAR; Side-roadway; Non-Invasive; High; All-day monitoring, high-accuracy classification. Microwaves; Side-roadway; Non-Invasive; High; Speed detection, vehicle detection, poor visibility conditions. Acoustic Arrays; Over-/Side-roadway; Non-Invasive; Low-Medium; Experimental setups, sound-based detection. Active Infrared; Side-roadway; Non-Invasive; Medium; Vehicle presence detection in limited lighting. Passive Infrared (Thermal); Side-roadway; Non-Invasive; High; Nighttime monitoring and classification. Inductive Loop Detectors (ILDs); In-roadway; Invasive; High; Permanent installations, vehicle detection and classification. Magnetometer; In-/On-roadway; Semi-Invasive; High; Portable traffic studies, length-based classification. Pneumatic Tubes; On-roadway (temporary); Non-Invasive (temporary); Low; Short-term traffic volume and speed studies.</p>
+<h3 class="text-heading">7. INTRODUCTION: Missing Mile</h3>
+<p class="text-body">High Volume: Crowdsourced data require volume density to be accurate of network conditions. High Costs: Typical installation of fiber-optic communication backbone may range between $70,000 to $200,000 per mile [2]. What happens when traffic volumes are too low for deployment? How much volume is considered meaningful? Figure 1.2: Conceptual illustration of the “missing-mile” gap in traffic monitoring. High accuracy at high cost and crowdsourced approaches rely on dense user usage, the proposed solution enables continuous, low-cost monitoring in low-density environments.</p>
+<h3 class="text-heading">8. INTRODUCTION: Citizen Science</h3>
+<p class="text-body">“Science by People” Science conducted by citizens with varying levels of engagement. Commonly referred to as a spectrum of varying levels of participation by citizens e.g., data collection, data processing, decision-making with domain experiments and program coordinators. “Science for People” Irwin’s et al. definition of science with the goal of providing for the improvement of the lives of citizens.</p>
+<h3 class="text-heading">9. RELATED WORKS</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">10. RELATED WORKS: Crowdsourcing Transportation Networks</h3>
+<p class="text-body">Figure 2.1: Waze traffic reporting options for users. User interface features an “active” approach to crowdsourcing through reports. Similar to other mapping application a passive approach is used through mobile smartphone’s sensors (e.g., accelerometer, global positioning) for traffic monitoring. ATMS and ATIS integration using “Waze for Cities” program. Waze.</p>
+<h3 class="text-heading">11. RELATED WORKS: Crowdsourcing Transportation Networks</h3>
+<p class="text-body">Wall-powered indoor traffic counter featuring camera-based and edge-based vehicle detection, classification, and trajectory generation (i.e., vehicle direction and speed) [108]. Leverages NB-IOT, an alternative LPWAN technology for data transfer. Performance comparable to ILDs during daytime conditions [45]. Telraam S2. Figure 2.2: Telraam indoor traffic monitoring solution, the Telraam S2 sensor deployed on a window [108].</p>
+<h3 class="text-heading">12. RELATED WORKS: Visualization Techniques</h3>
+<p class="text-body">Figure 2.4: The average number of vehicles given a day of the week and hour in Utah. The effect of a snowstorm is illustrated through the lower intensity cells compared to the rest of the week [95]. Figure 2.3: A ThemeRiver used to visualize the usage of terms between 1960 to 1961 [37].</p>
+<h3 class="text-heading">13. RELATED WORKS: TripVista - Triple Perspective Visual Trajectory Analytics</h3>
+<p class="text-body">Figure 2.5: The TripVista user interface [35]. Several visualizations are used including: ThemeRiver, Spiral Graphs, and Scatter Plots.</p>
+<h3 class="text-heading">14. CHALLENGES &amp; MOTIVATIONS</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">15. CHALLENGES &amp; MOTIVATIONS: Motivation</h3>
+<p class="text-body">Data-Driven Safety for Underserved Roadways Continuously capture traffic activity where monitoring limited for rural-roads or urban neighborhood streets for data driven operations. Citizen Participation through Quantitative Traffic Data Expand public engagement beyond distributed surveys and public meetings to include quantitative data collection.</p>
+<h3 class="text-heading">16. CHALLENGES &amp; MOTIVATIONS: Challenges</h3>
+<p class="text-body">Hardware Design. Nighttime Monitoring Lack of Cellular and Broadband Coverage System Portability. User Interface (UI) Development. Limited Vehicle Trajectory Data Accessible Things Stack and Solution Integration.</p>
+<h3 class="text-heading">17. METHODOLOGY</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">18. METHODOLOGY: Overview</h3>
+<p class="text-body">Requirements Analysis. Proposed Traffic Counting Device (TCD). Road Citizen Inspector (RCI). Web Application.</p>
+<h3 class="text-heading">19. METHODOLOGY: Requirements Analysis</h3>
+<p class="text-body">Software Development Life Cycle (SDLC) Process…. Primary Users. Viewers, Administrations (both Citizen Scientists). Summary of Use Cases. Device Provisioning, Session Generation, Management, Visualization, Data Querying. FRS &amp; NFRS. TCD: 20 FRS, 10 NFRS. RCI: 23 FRS, 8 NFRS. Requirement Traceability Matrix. TCD: 20 FRS mapped to 13 UCS. RCI: 23 FRS mapped to 13 UCS.</p>
+<h3 class="text-heading">20. METHODOLOGY: Proposed Traffic Counting Device (TCD)</h3>
+<p class="text-body">Figure 3.1: The RCI system architecture illustrates independent microservices deployed within a containerized environment, with asynchronous workers consuming scheduled jobs from a message broker. Distributed Processing/Message Queue Broker by using RabbitMQ for processing asynchronous tasks (e.g., session expiration and uplink payload processing). Business Logic and Access Control is enforced using Hono and an Application Gateway service. Scaling and Redundancy/Containerization using Docker and NGINX, microservices are replicated with future scaling capability. Data Persistence is accomplished by each microservice’s own Postgres database.</p>
+<h3 class="text-heading">21. METHODOLOGY: Web Application</h3>
+<p class="text-body">Figure 3.2: System architecture of the Road Citizen front-end. Layered architecture for application subsystems, primarily that of data persistence and application state. Dexie.js: A JavaScript wrapper around IndexedDB used to simplify local browser database storage and queries. Zustand: A lightweight state-management library to store and update client-side application state. TanStack Router: A routing library used to manage page navigation and URL-based application state. TanStack Query: A server-state management library used to cache and update data from backend services.</p>
+<h3 class="text-heading">22. SCENARIOS OF USE &amp; DEMO</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">23. SCENARIOS OF USE – A, B &amp; C</h3>
+<p class="text-body">Scenario A: Rural Communities Residents can track vehicle types to understand economic impact. ThemeRiver can identify temporal peaks, Network Direction and Vehicle Composition infer stopped vehicles and their types. Scenario B: Single-Family Neighborhoods Residents can use data for safety concerns and speeding through low-speed residential streets. Network Speed shows where cars are going too fast, Device Workspace and Lane Graph show which streets and which direction. Scenario C: Transportation Agencies Citizens can extend agency traffic monitoring by deploying their own TCDs in coverage gaps. Records Workspace lets citizens export CSV's to share with agencies.</p>
+<h3 class="text-heading">24. SCENARIOS OF USE – Demonstration</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">25. USER STUDY &amp; PEER REVIEW FEEDBACK</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">26. USER STUDY &amp; PEER REVIEW FEEDBACK: Mixed-Methods Evaluation Design</h3>
+<p class="text-body">Mini-VLAT Visualization Literacy Assessment Test A 12-item test. We used the 8 items relevant to our study to set a baseline, so post-test results aren't confused with prior literacy gaps [55,77]. Figure 1: The 12 data visualizations used in the Mini-VLAT [77]. Nielsen Heuristic Scale Diagnostic Principal Ratings Ten of Nielsen's usability heuristics given as participant statements on a 7-point Likert scale. Items below the midpoint are flagged as candidates for redesign [71,72,73]. Figure 2: The ten principles for usable design [72]. System Usability Scale (SUS) Benchmarked Score Ten item questionnaire producing a 0-100 score with usability and learnability sub-scales [11,17, 88]. Figure 3: The System Usability Scale (SUS) survey [17].</p>
+<h3 class="text-heading">27. PEER REVIEW FEEDBACK: Mixed-Methods Evaluation Design</h3>
+<p class="text-body">6.20/8 Mini-VLAT mean. Peer Evaluation (n = 5) consisting of 2 undergraduate students and 3 graduate students with a score slightly above literacy baseline. A literacy pre-test before a usability test tells us whether a low score reflects the interface or the user's prior chart skills. Key: Citizens will likely score lower, so primary visualizations should lean on simple chart types.</p>
+<h3 class="text-heading">28. PEER REVIEW FEEDBACK: Results (n = 5)</h3>
+<p class="text-body">5/10 Heuristics below Midpoint. Below 4.0 on a 7-point scale means the average participant disagreed the heuristic was met. Top: Match between System &amp; Real World Users could navigate the interface, but RCI gave them no feedback. Key: Repair RCI feedback loop, not the navigation.</p>
+<h3 class="text-heading">29. PEER REVIEW FEEDBACK: Results (n = 5)</h3>
+<p class="text-body">44.3/100 Mean SUS Score. Scores below 50 are considered “poor” and indicate revision before broader deployment. Highest Scored of (-) was Question #10 Getting started was harder than actually using RCI: Learnability (35.0) < Usability (46.7) Key: Fix the onboarding, not the whole RCI system (iterative process).</p>
+<h3 class="text-heading">30. CONCLUSION AND FUTURE WORK</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">31. CONCLUSION AND FUTURE WORK: Conclusion</h3>
+<p class="text-body">&quot;Missing-Mile&quot; Problem Deployments aren't financially or geographically feasible, RCI gives smaller municipalities and scalable traffic data without the infrastructure cost. Two Systems Work as a Unit RCI turns that data into community-shareable visualizations together they give citizen scientists end-to-end tooling from collection to analysis. Pilot evaluation Flagged the Interface Participants completed tasks and interpreted the major visualizations, but RCI needs onboarding and feedback refinement before broader public deployment.</p>
+<h3 class="text-heading">32. CONCLUSION AND FUTURE WORK: Future Work</h3>
+<p class="text-body">Extend the Backend for Integration Add a standardized opt-in API. Build a one-page report-generation to summarize visualizations. Refine the Interface against Pilot Feedback Add interactive tutorials and enhanced documentation. Implement an in-app provisioning flow. Run a broader User Study Evaluate the full workflow across a more diverse population. Test visualization literacy and real-world usefulness beyond the citizen-scientist.</p>
+<h3 class="text-heading">33. REFERENCES</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">34. Selected references</h3>
+<p class="text-body">[2] Federal Highway Administration. Traffic Monitoring Guide. Technical report, United States Department of Transportation, 2022. url: https://rosap.ntl.bts.gov/view/dot/74643. [7] Ashley Auer, Shelley Feese, and Stephen Lockwood. History of Intelligent Transportation Systems. Technical report, United States Department of Transportation, 2016. url: https://rosap.ntl.bts.gov/view/dot/30826. [11] Aaron Bangor, Philip Kortum, and James Miller. Determining what individual sus scores mean: adding an adjective rating scale. Journal of usability studies, 4(3):114–123, 2009. [17] John Brooke et al. Sus-a quick and dirty usability scale. Usability evaluation in industry, 189(194):4–7, 1996. [35] Hanqi Guo, Zuchao Wang, Bowen Yu, Huijing Zhao, and Xiaoru Yuan. Tripvista: triple perspective visual trajectory analytics and its application on microscopic traffic data at a road intersection. In 2011 IEEE Pacific Visualization Symposium, pages 163–170, 2011. doi: 10.1109/PACIFICVIS.2011.5742386. [37] S. Havre, B. Hetzler, and L. Nowell. Themeriver: visualizing theme changes over time. In IEEE Symposium on Information Visualization 2000. INFOVIS 2000. Proceedings, pages 115–123, 2000. doi: 10.1109/INFVIS.2000.885098. [45] Miha Janež, Špela Verovšek, Tadeja Zupančič, and Miha Moškon. Citizen science for traffic monitoring: investigating the potentials for complementing traffic counters with crowdsourced data. Sustainability, 14(2), 2022. issn: 2071-1050. doi: 10.3390/su14020622. url: https://www.mdpi.com/2071-1050/14/2/622. [55] Sukwon Lee, Sung-Hee Kim, and Bum Chul Kwon. Vlat: development of a visualization literacy assessment test. IEEE transactions on visualization and computer graphics, 23(1):551–560, 2016. [71] Jakob Nielsen. How to conduct a heuristic evaluation. Nielsen Norman Group, 1(1):8, 1995. [72] Jakob Nielsen. Usability engineering. Morgan Kaufmann, 1994. [73] Jakob Nielsen and Thomas K Landauer. A mathematical model of the finding of usability problems. In Proceedings of the INTERACT'93 and CHI'93 conference on Human factors in computing systems, pages 206–213, 1993. [77] Saugat Pandey and Alvitta Ottley. Mini-vlat: a short and effective measure of visualization literacy. In Computer graphics forum, volume 42 of number 3, pages 1–11. Wiley Online Library, 2023. [88] Jeff Sauro and James R Lewis. Quantifying the user experience: Practical statistics for user research. Morgan Kaufmann, 2016. [95] Ying Song and Harvey J. Miller. Exploring traffic flow databases using space-time plots and data cubes. Transportation, 39(2):215–234, 2012. doi: 10.1007/s11116-011-9343-z. url: https://doi.org/10.1007/s11116-011-9343-z. [96] Bruno Strasser, Jérôme Baudry, Dana Mahr, Gabriela Sanchez, and Elise Tancoigne. &quot;citizen science&quot;? rethinking science and public participation. Science Technology Studies, 32, 2, 2019. url: https://infoscience.epfl.ch/handle/20.500.14299/161749. [108] Telraam. Telraam s2: our new sensor – small, smart and powerful. https://telraam.net/en/S2, 2025. [110] The Things Industries. Architecture - the things stack for lorawan. https://www.thethingsindustries.com/docs/concepts/architecture/, 2025.</p>
+<h3 class="text-heading">35. Acknowledgments</h3>
+<p class="text-body">Pictures only.</p>
+<h3 class="text-heading">36. Acknowledgements</h3>
+<p class="text-body">This material is based in part upon work supported by the National Science Foundation under grant numbers: OAC-2209806, and OIA-2148788. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.</p>
+<h3 class="text-heading">37. Acknowledgements: Nara, JPN</h3>
+<p class="text-body">The crosswalks are so good even the deer skipped jaywalking... &quot;I waited for the light too&quot;.</p>
+<div class="fold-end"></div></details></section>
+<section style="margin-top:48px">
+<h2 class="eyebrow">Poster</h2>
+<div class="poster-board">
+<img src="assets/img/rci-poster.webp" alt="Road Citizen Inspector research poster. Main finding: people read the traffic data correctly, but most still found the app hard to use" width="2880" height="2160" class="poster"></div>
+<details class="fold">
+<summary class="fold-title">Poster text (accessible version) <span aria-hidden="true" class="fold-plus">+</span></summary>
+<h3 class="text-heading">Main finding</h3>
+<p class="text-body">People read the traffic data correctly. Most still found the app hard to use. Five of the six tasks we report were answered correctly by all five people, but the average usability score was 44.3 out of 100, which falls in the “poor” range.</p>
+<h3 class="text-heading">Why it matters</h3>
+<p class="text-body">Fixed traffic sensors need costly infrastructure, and navigation apps need many active users to stay accurate. Low-traffic roads have neither.</p>
+<h3 class="text-heading">How we tested it</h3>
+<p class="text-body">Five students took eight items from a chart-reading test (Mini-VLAT), used the app for four tasks, then rated it on Nielsen’s heuristics and the System Usability Scale (SUS). They averaged 6.2 of 8 on the chart items.</p>
+<h3 class="text-heading">What to fix first</h3>
+<p class="text-body">Clear the clutter. Guide the setup with an in-app checklist. Show status and explain errors in place. Show where data came from.</p>
+<h3 class="text-heading">Limits</h3>
+<p class="text-body">A small pilot with digitally fluent students on desktop computers. The next study needs more people, from the communities RCI is meant to serve.</p>
+<div class="fold-end"></div></details></section>
+<section class="demo">
+<div class="demo-row">
+<div style="flex:3 1 480px;min-width:0"><svg viewBox="0 0 800 460" role="img" id="quiz-chart" aria-label="Bar chart of vehicles per hour. The tallest bar is at 8 AM." style="display:block;width:100%;border-radius:16px;border:1px solid var(--line);box-sizing:border-box;background:#FFFFFF;font:400 17px var(--sans);fill:var(--ink)">
+<g data-chart><path d="M58 392H790" stroke="#DDD8CD" stroke-width="2"/><text x="50" y="398" text-anchor="end">0</text><path d="M58 314H790" stroke="#DDD8CD" stroke-width="2"/><text x="50" y="320" text-anchor="end">500</text><path d="M58 237H790" stroke="#DDD8CD" stroke-width="2"/><text x="50" y="243" text-anchor="end">1,000</text><path d="M58 160H790" stroke="#DDD8CD" stroke-width="2"/><text x="50" y="166" text-anchor="end">1,500</text><path d="M58 82H790" stroke="#DDD8CD" stroke-width="2"/><text x="50" y="88" text-anchor="end">2,000</text><path d="M68.0 392V346.4q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M97.4 392V363.4q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M126.8 392V372.8q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M156.2 392V377.4q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M185.6 392V368.1q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M215.0 392V330.9q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M244.4 392V244.1q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M273.8 392V141.8q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M303.2 392V70.5q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M332.6 392V166.6q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M362.0 392V237.9q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M391.4 392V250.3q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M420.8 392V239.4q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M450.2 392V244.1q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M479.6 392V231.7q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M509.0 392V196.1q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M538.4 392V144.9q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M567.8 392V109.2q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M597.2 392V179.0q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M626.6 392V244.1q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M656.0 392V278.2q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M685.4 392V296.8q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M714.8 392V315.4q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><path d="M744.2 392V332.4q0 -4 4 -4h12q4 0 4 4V392Z" fill="#7F93AD"/><text x="78" y="420" text-anchor="middle">12 AM</text><text x="196" y="420" text-anchor="middle">4 AM</text><text x="313" y="420" text-anchor="middle">8 AM</text><text x="431" y="420" text-anchor="middle">Noon</text><text x="548" y="420" text-anchor="middle">4 PM</text><text x="666" y="420" text-anchor="middle">8 PM</text><text x="58" y="36" style="font-weight:600">Vehicles per hour</text></g>
+<g data-chart hidden><path d="M400 192L431 205L444 236L431 267L400 280L369 267L356 236L369 205Z" fill="none" stroke="#DDD8CD" stroke-width="2"/><path d="M400 148L462 174L488 236L462 298L400 324L338 298L312 236L338 174Z" fill="none" stroke="#DDD8CD" stroke-width="2"/><path d="M400 104L493 143L532 236L493 329L400 368L307 329L268 236L307 143Z" fill="none" stroke="#DDD8CD" stroke-width="2"/><path d="M400 60L524 112L576 236L524 360L400 412L276 360L224 236L276 112Z" fill="none" stroke="#DDD8CD" stroke-width="2"/><path d="M400 69L444 192L479 236L412 248L400 342L381 255L330 236L391 227Z" fill="#D9A08F" fill-opacity=".45" stroke="#D9A08F" stroke-width="4" stroke-linejoin="round"/><circle cx="400" cy="69" r="6" fill="#333230"/><text x="400" y="42" text-anchor="middle" style="font-weight:600">N</text><circle cx="444" cy="192" r="6" fill="#333230"/><text x="541" y="101" text-anchor="middle" style="font-weight:600">NE</text><circle cx="479" cy="236" r="6" fill="#333230"/><text x="600" y="242" text-anchor="middle" style="font-weight:600">E</text><circle cx="412" cy="248" r="6" fill="#333230"/><text x="541" y="383" text-anchor="middle" style="font-weight:600">SE</text><circle cx="400" cy="342" r="6" fill="#333230"/><text x="400" y="442" text-anchor="middle" style="font-weight:600">S</text><circle cx="381" cy="255" r="6" fill="#333230"/><text x="259" y="383" text-anchor="middle" style="font-weight:600">SW</text><circle cx="330" cy="236" r="6" fill="#333230"/><text x="200" y="242" text-anchor="middle" style="font-weight:600">W</text><circle cx="391" cy="227" r="6" fill="#333230"/><text x="259" y="101" text-anchor="middle" style="font-weight:600">NW</text><text x="408" y="188" style="font-size:15px">500</text><text x="408" y="144" style="font-size:15px">1,000</text><text x="408" y="100" style="font-size:15px">1,500</text><text x="408" y="56" style="font-size:15px">2,000</text><text x="20" y="36" style="font-weight:600">Vehicles by direction</text></g>
+<g data-chart hidden><text x="20" y="36" style="font-weight:600">Average speed, miles per hour</text><text x="170" y="92" text-anchor="middle">6 AM</text><text x="282" y="92" text-anchor="middle">8 AM</text><text x="394" y="92" text-anchor="middle">10 AM</text><text x="506" y="92" text-anchor="middle">Noon</text><text x="618" y="92" text-anchor="middle">2 PM</text><text x="730" y="92" text-anchor="middle">4 PM</text><text x="20" y="148">North</text><rect x="118" y="108" width="106" height="70" rx="8" fill="#C0C8D4"/><text x="171" y="150" text-anchor="middle" class="cell-dark">31</text><rect x="230" y="108" width="106" height="70" rx="8" fill="#8391A4"/><text x="283" y="150" text-anchor="middle" class="cell-light">24</text><rect x="342" y="108" width="106" height="70" rx="8" fill="#728196"/><text x="395" y="150" text-anchor="middle" class="cell-light">22</text><rect x="454" y="108" width="106" height="70" rx="8" fill="#9EA8B8"/><text x="507" y="150" text-anchor="middle" class="cell-dark">27</text><rect x="566" y="108" width="106" height="70" rx="8" fill="#AFB8C6"/><text x="619" y="150" text-anchor="middle" class="cell-dark">29</text><rect x="678" y="108" width="106" height="70" rx="8" fill="#D2D8E1"/><text x="731" y="150" text-anchor="middle" class="cell-dark">33</text><text x="20" y="224">East</text><rect x="118" y="184" width="106" height="70" rx="8" fill="#A6B0BF"/><text x="171" y="226" text-anchor="middle" class="cell-dark">28</text><rect x="230" y="184" width="106" height="70" rx="8" fill="#586982"/><text x="283" y="226" text-anchor="middle" class="cell-light">19</text><rect x="342" y="184" width="106" height="70" rx="8" fill="#69798F"/><text x="395" y="226" text-anchor="middle" class="cell-light">21</text><rect x="454" y="184" width="106" height="70" rx="8" fill="#8C99AB"/><text x="507" y="226" text-anchor="middle" class="cell-dark">25</text><rect x="566" y="184" width="106" height="70" rx="8" fill="#95A0B1"/><text x="619" y="226" text-anchor="middle" class="cell-dark">26</text><rect x="678" y="184" width="106" height="70" rx="8" fill="#B8C0CD"/><text x="731" y="226" text-anchor="middle" class="cell-dark">30</text><text x="20" y="300">South</text><rect x="118" y="260" width="106" height="70" rx="8" fill="#D2D8E1"/><text x="171" y="302" text-anchor="middle" class="cell-dark">33</text><rect x="230" y="260" width="106" height="70" rx="8" fill="#3E516D"/><text x="283" y="302" text-anchor="middle" class="cell-light">16</text><rect x="342" y="260" width="106" height="70" rx="8" fill="#617188"/><text x="395" y="302" text-anchor="middle" class="cell-light">20</text><rect x="454" y="260" width="106" height="70" rx="8" fill="#A6B0BF"/><text x="507" y="302" text-anchor="middle" class="cell-dark">28</text><rect x="566" y="260" width="106" height="70" rx="8" fill="#B8C0CD"/><text x="619" y="302" text-anchor="middle" class="cell-dark">30</text><rect x="678" y="260" width="106" height="70" rx="8" fill="#E3E8EF"/><text x="731" y="302" text-anchor="middle" class="cell-dark">35</text><text x="20" y="376">West</text><rect x="118" y="336" width="106" height="70" rx="8" fill="#AFB8C6"/><text x="171" y="378" text-anchor="middle" class="cell-dark">29</text><rect x="230" y="336" width="106" height="70" rx="8" fill="#7B899D"/><text x="283" y="378" text-anchor="middle" class="cell-light">23</text><rect x="342" y="336" width="106" height="70" rx="8" fill="#8391A4"/><text x="395" y="378" text-anchor="middle" class="cell-light">24</text><rect x="454" y="336" width="106" height="70" rx="8" fill="#95A0B1"/><text x="507" y="378" text-anchor="middle" class="cell-dark">26</text><rect x="566" y="336" width="106" height="70" rx="8" fill="#9EA8B8"/><text x="619" y="378" text-anchor="middle" class="cell-dark">27</text><rect x="678" y="336" width="106" height="70" rx="8" fill="#C9D0DA"/><text x="731" y="378" text-anchor="middle" class="cell-dark">32</text></g></svg></div>
+<div style="flex:2 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px;justify-content:center">
+<h2 class="demo-title">Can you read the traffic?</h2>
+<p style="margin:0;font-size:14px;color:var(--mute)">Question <span id="quiz-number">1</span> of 3</p>
+<p id="quiz-question" style="margin:0;font-size:19px;font-weight:600">Which hour was the busiest?</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+<button type="button" data-answer class="btn answer">8 AM</button>
+<button type="button" data-answer class="btn answer">Noon</button>
+<button type="button" data-answer class="btn answer">5 PM</button>
+<button type="button" data-answer class="btn answer">8 PM</button></div>
+<p id="quiz-feedback" aria-live="polite" style="margin:0;min-height:78px"></p>
+<div>
+<button type="button" id="quiz-next" hidden class="btn btn-solid">Next question</button></div></div></div>
+<p class="demo-note">The traffic numbers in this demo are made up. The study results in the answers are real, from five participants.</p></section>
+<nav aria-label="Projects" class="pager"><a href="index.html#research" class="btn">All work</a><a href="real-or-ai.html" class="btn">Next: Real or AI? Follow the gaze</a></nav></div>

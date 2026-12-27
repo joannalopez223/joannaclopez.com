@@ -1,0 +1,52 @@
+---
+layout: default
+title: "Real or AI? Follow the gaze"
+description: "When a picture is made by AI, where do we look, do we believe it, and do we remember it? An eye-tracking study by Joanna Lopez and coauthors."
+scripts: [gaze]
+---
+<div class="page-top">
+<div class="wrap page-head">
+<h1 class="paper-title">Gaze, Authenticity Judgments, and Recognition Memory for AI-Generated Affective Images</h1>
+<p class="tagline">When a picture is made by AI, where do we look, do we believe it, and do we remember it?</p>
+<h2 class="eyebrow" style="margin-top:32px">Authors</h2>
+<ul class="chips">
+<li class="author author-me"><span aria-hidden="true" class="initials initials-me">JL</span>Lopez, J.</li>
+<li class="author"><span aria-hidden="true" class="initials">LC</span>Crosswell, L.</li>
+<li class="author"><span aria-hidden="true" class="initials">NK</span>Kamaruddin, N.</li>
+<li class="author"><span aria-hidden="true" class="initials">FH</span>Harris, F. C., Jr.</li></ul></div></div>
+<div class="wrap page-body">
+<section class="venue">
+<p class="venue-kind">Under review</p>
+<p class="venue-name">Frontiers in Computer Science</p>
+<p class="venue-note">Journal article</p></section>
+<section class="soon">
+<h2 class="section-title">Coming soon</h2>
+<p class="soon-text">This paper is under review. The abstract and paper will be here once it is published.</p></section>
+<section style="margin-top:44px">
+<h2 class="eyebrow">Award-winning poster from this study</h2>
+<div style="display:flex;flex-wrap:wrap;gap:28px 56px;align-items:flex-start">
+<div class="col-half">
+<h3 class="section-title">Fooled at First Sight?</h3>
+<p style="margin:10px 0 0;font:italic 400 19px/1.45 var(--serif);color:var(--mute)">Eye-Tracking, Memory Recall, and Psychometric Modeling of Real vs. AI Image Judgments</p>
+<p style="margin:16px 0 0"><strong>2nd place, Doctoral Students in STEM and Public Health, 2026 UNR Graduate Poster Symposium.</strong> I presented this study at the <a href="https://www.unr.edu/gsa/recognition-and-events/graduate-poster-symposium" target="_blank" rel="noopener" class="inherit-link">Graduate Student Association’s poster competition</a> on October 27, 2026. My coauthors were Laura Crosswell and Frederick C. Harris, Jr.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px"><a href="https://joannalopez223.github.io/fooled-at-first-sight/" target="_blank" rel="noopener" class="btn">Visit the poster website</a><a href="https://github.com/joannalopez223/fooled-at-first-sight" target="_blank" rel="noopener" class="btn">View on GitHub</a></div></div>
+<div class="col-half">
+<p style="margin:0">42 people looked at 18 pairs of pictures, each with one real photo and one AI image, and picked the AI one while we tracked their eyes. Then they took two memory tests, 10 minutes apart.</p>
+<h3 style="margin:20px 0 10px;font:600 19px/1.3 var(--serif)">What we found</h3>
+<ul style="margin:0;padding-left:20px">
+<li style="margin:0 0 10px">AI images drew more attention but led to faster decisions.</li>
+<li style="margin:0 0 10px">After 10 minutes, people made more false memory errors, but their memory for images they had actually seen held steady.</li>
+<li style="margin:0 0 10px">Emotional images made AI easier to spot. Nature scenes made it harder.</li></ul></div></div></section>
+<section class="demo">
+<div class="demo-row">
+<div style="flex:3 1 480px;min-width:0"><svg viewBox="0 0 800 460" id="gaze-scene" tabindex="0" role="application" aria-label="Illustrated lake scene hidden behind a spotlight. Use the arrow keys to move the spotlight." style="display:block;width:100%;border-radius:16px;border:1px solid var(--line);box-sizing:border-box;cursor:crosshair;touch-action:pan-y"><rect width="800" height="460" fill="#EADFC9"/><circle cx="590" cy="130" r="74" fill="#D9A08F"/><path d="M0 270L150 110L260 220L390 70L560 270Z" fill="#7F93AD"/><path d="M390 70L560 270H400L430 170Z" fill="#333230" opacity=".25"/><path d="M0 262Q220 220 430 262T800 246V460H0Z" fill="#F4F1EA"/><path d="M0 330Q200 300 400 330T800 322V460H0Z" fill="#D9A08F" style="mix-blend-mode:normal"/><path d="M470 330H640L612 372H500Z" fill="#333230"/><path d="M552 326V226L618 318Z" fill="#FFFFFF"/><path d="M544 326V244L496 318Z" fill="#7F93AD"/><path d="M110 460V330" stroke="#333230" stroke-width="14"/><circle cx="110" cy="300" r="62" fill="#7F93AD"/><circle cx="142" cy="332" r="40" fill="#333230" opacity=".28"/><path d="M250 120q14 -14 28 0q14 -14 28 0M300 80q11 -11 22 0q11 -11 22 0" fill="none" stroke="#333230" stroke-width="6" stroke-linecap="round"/><path id="gaze-cover" d="M0 0H800V460H0ZM308 230a92 92 0 1 0 184 0a92 92 0 1 0 -184 0Z" fill="#333230" fill-rule="evenodd" opacity=".93"/><path id="gaze-line" d="M0 0" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/><path id="gaze-dots" d="M0 0" fill="#FFFFFF" stroke="#333230" stroke-width="5"/></svg></div>
+<div style="flex:2 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px;justify-content:center">
+<h2 class="demo-title">Where do you look?</h2>
+<p style="margin:0">Move the spotlight around the picture. Your cursor stands in for your eyes, or use the arrow keys. Then make the call.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<button type="button" data-gaze-answer="real" class="btn btn-solid">Looks real</button>
+<button type="button" data-gaze-answer="AI-made" class="btn btn-solid">Looks AI-made</button>
+<button type="button" id="gaze-reset" class="btn">Start over</button></div>
+<p id="gaze-message" aria-live="polite" style="margin:0;font-weight:700;min-height:3.1em">Take your time, then choose.</p></div></div>
+<p class="demo-note">The picture is a drawing, not a study image, and nothing you do here is study data.</p></section>
+<nav aria-label="Projects" class="pager"><a href="index.html#research" class="btn">All work</a><a href="ai-images-and-emotion.html" class="btn">Next: Can AI pictures move us?</a></nav></div>

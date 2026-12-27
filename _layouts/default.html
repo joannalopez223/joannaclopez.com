@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+{%- assign page_title = page.title -%}
+{%- unless page.url == "/" or page.url == "/index.html" -%}
+{%- assign page_title = page.title | append: " | " | append: site.title -%}
+{%- endunless -%}
+{%- assign page_url = page.url | replace: "/index.html", "/" | absolute_url %}
+<title>{{ page_title | escape }}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="author" content="{{ site.title }}">
+<meta name="theme-color" content="#FFF3EF">
+{%- unless page.error_page %}
+<link rel="canonical" href="{{ page_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page_url }}">
+<meta property="og:image" content="{{ '/assets/img/social-preview.png' | absolute_url }}">
+<meta property="og:image:alt" content="A line drawing of an eye beside the words Joanna Lopez">
+<meta name="twitter:card" content="summary_large_image">
+{%- endunless %}
+{%- comment %} Links are relative so the site works at any address. Only the 404 page, which can appear at any depth, needs absolute ones. {% endcomment %}
+{%- if page.error_page %}
+<base href="{{ '/' | absolute_url }}">
+{%- endif %}
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<div class="page">
+<a class="skip" href="{% if page.error_page %}{{ page.url }}{% endif %}#main">Skip to main content</a>
+<div class="site-top">
+<header id="top" class="wrap site-header">
+<a class="site-name" href="index.html">{{ site.title }}</a>
+<nav class="site-nav" aria-label="Main">
+<a href="index.html#research">Research</a>
+<a href="index.html#projects">Projects</a>
+<a href="mentoring.html"{% if page.section == "mentoring" %} aria-current="page"{% endif %}>Mentoring</a>
+<a href="about.html"{% if page.section == "about" %} aria-current="page"{% endif %}>About</a>
+</nav>
+</header>
+</div>
+<main id="main" tabindex="-1">
+{{ content }}
+</main>
+<footer id="contact" class="site-footer">
+<div class="wrap">
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="https://www.linkedin.com/in/joannaclopez/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://orcid.org/0009-0009-9055-4907" target="_blank" rel="noopener">ORCID</a></p>
+</div>
+</footer>
+</div>
+{%- for script in page.scripts %}
+<script src="assets/js/{{ script }}.js" defer></script>
+{%- endfor %}
+</body>
+</html>
